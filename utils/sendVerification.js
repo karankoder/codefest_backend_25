@@ -20,7 +20,7 @@ export const sendVerification = async (to, otp, name, password, referralCode, re
 	const mailOptions = {
 		from,
 		to,
-		subject: "Email Verification - Codefest'25",
+		subject: "Email Verification - Codefest'26",
 		html: `
         <html lang="en">
 
